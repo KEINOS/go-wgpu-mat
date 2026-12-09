@@ -87,7 +87,7 @@ device buffers to the host, compute in Go, and write the result back.
 
 ## Installation
 
-- Requires Go 1.25+. 
+- Requires Go 1.25+
 
 ```sh
 go get github.com/KEINOS/go-wgpu-mat/mat
