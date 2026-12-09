@@ -87,21 +87,10 @@ device buffers to the host, compute in Go, and write the result back.
 
 ## Installation
 
-Requires Go 1.25+. `gogpu/wgpu` supports builds with CGO enabled or disabled.
-A C compiler is not needed when building with `CGO_ENABLED=0`.
+- Requires Go 1.25+. 
 
 ```sh
 go get github.com/KEINOS/go-wgpu-mat/mat
-```
-
-Backend packages are registered internally by `mat`, so user code
-does not need blank imports.
-
-Build in either mode:
-
-```sh
-CGO_ENABLED=0 go build ./...
-CGO_ENABLED=1 go build ./...
 ```
 
 ## Quickstart
@@ -161,6 +150,15 @@ func main() {
   // Output:
   // [19 22 43 50]
 }
+```
+
+Backend packages are registered internally by `mat`, so user code does not need blank imports.
+
+C compiler is not needed when building with `CGO_ENABLED=0`. Build in either mode:
+
+```sh
+CGO_ENABLED=0 go build ./...
+CGO_ENABLED=1 go build ./...
 ```
 
 ## API
